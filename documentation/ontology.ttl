@@ -1495,15 +1495,6 @@ xsd:date rdf:type rdfs:Datatype .
                                                        "Valor de cantidad"@es .
 
 
-###  http://schema.org/PostalAddress
-<http://schema.org/PostalAddress> rdf:type owl:Class ;
-                                  rdfs:comment "Dirección postal según schema.org."@es ,
-                                               "Postal address according to schema.org."@en ;
-                                  rdfs:isDefinedBy <http://schema.org/> ;
-                                  rdfs:label "Dirección postal (schema)"@es ,
-                                             "Postal address (schema)"@en .
-
-
 ###  http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> rdf:type owl:Class ;
                                                                                    rdfs:comment "Autonomous Community or Autonomous City in the Spanish territory."@en ,
@@ -1640,6 +1631,15 @@ xsd:date rdf:type rdfs:Datatype .
                                   "Documento con recomendaciones para el usuario/arrendatario del edificio sobre cómo utilizar el edificio y sus sistemas para lograr la máxima eficiencia energética (Art. 8.1.f)."@es ;
                      rdfs:label "Recomendaciones de uso para el usuario"@es ,
                                 "User recommendations"@en .
+
+
+###  https://schema.org/PostalAddress
+<https://schema.org/PostalAddress> rdf:type owl:Class ;
+                                   rdfs:comment "Dirección postal según schema.org."@es ,
+                                                "Postal address according to schema.org."@en ;
+                                   rdfs:isDefinedBy <https://schema.org/> ;
+                                   rdfs:label "Dirección postal (schema)"@es ,
+                                              "Postal address (schema)"@en .
 
 
 #################################################################

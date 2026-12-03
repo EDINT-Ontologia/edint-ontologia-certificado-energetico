@@ -638,26 +638,6 @@
     "@value" : "Valor de cantidad"
   } ]
 }, {
-  "@id" : "http://schema.org/PostalAddress",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "es",
-    "@value" : "Dirección postal según schema.org."
-  }, {
-    "@language" : "en",
-    "@value" : "Postal address according to schema.org."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "http://schema.org/"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "es",
-    "@value" : "Dirección postal (schema)"
-  }, {
-    "@language" : "en",
-    "@value" : "Postal address (schema)"
-  } ]
-}, {
   "@id" : "http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -3612,6 +3592,26 @@
 }, {
   "@id" : "https://edint.es/kos/RecommendationType",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "https://schema.org/PostalAddress",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "es",
+    "@value" : "Dirección postal según schema.org."
+  }, {
+    "@language" : "en",
+    "@value" : "Postal address according to schema.org."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "https://schema.org/"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "es",
+    "@value" : "Dirección postal (schema)"
+  }, {
+    "@language" : "en",
+    "@value" : "Postal address (schema)"
+  } ]
 }, {
   "@id" : "https://schema.org/affiliation",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]

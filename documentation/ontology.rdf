@@ -2161,19 +2161,6 @@
     
 
 
-    <!-- http://schema.org/PostalAddress -->
-
-
-    <owl:Class rdf:about="http://schema.org/PostalAddress">
-        <rdfs:comment xml:lang="es">Dirección postal según schema.org.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Postal address according to schema.org.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org/"/>
-        <rdfs:label xml:lang="es">Dirección postal (schema)</rdfs:label>
-        <rdfs:label xml:lang="en">Postal address (schema)</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia -->
 
 
@@ -2373,6 +2360,19 @@
         <rdfs:comment xml:lang="es">Documento con recomendaciones para el usuario/arrendatario del edificio sobre cómo utilizar el edificio y sus sistemas para lograr la máxima eficiencia energética (Art. 8.1.f).</rdfs:comment>
         <rdfs:label xml:lang="es">Recomendaciones de uso para el usuario</rdfs:label>
         <rdfs:label xml:lang="en">User recommendations</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PostalAddress -->
+
+
+    <owl:Class rdf:about="https://schema.org/PostalAddress">
+        <rdfs:comment xml:lang="es">Dirección postal según schema.org.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Postal address according to schema.org.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="es">Dirección postal (schema)</rdfs:label>
+        <rdfs:label xml:lang="en">Postal address (schema)</rdfs:label>
     </owl:Class>
     
 

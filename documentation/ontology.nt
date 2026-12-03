@@ -1440,14 +1440,6 @@ _:genid83 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <http://qudt.org/schema/qudt/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#label> "Quantity value"@en .
 <http://qudt.org/schema/qudt/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#label> "Valor de cantidad"@es .
 # 
-# http://schema.org/PostalAddress
-<http://schema.org/PostalAddress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "Dirección postal según schema.org."@es .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "Postal address according to schema.org."@en .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Dirección postal (schema)"@es .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Postal address (schema)"@en .
-# 
 # http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> <http://www.w3.org/2000/01/rdf-schema#comment> "Autonomous Community or Autonomous City in the Spanish territory."@en .
@@ -1573,6 +1565,14 @@ _:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://edint.es/def/certificado-energetico#UserRecommendations> <http://www.w3.org/2000/01/rdf-schema#comment> "Documento con recomendaciones para el usuario/arrendatario del edificio sobre cómo utilizar el edificio y sus sistemas para lograr la máxima eficiencia energética (Art. 8.1.f)."@es .
 <https://edint.es/def/certificado-energetico#UserRecommendations> <http://www.w3.org/2000/01/rdf-schema#label> "Recomendaciones de uso para el usuario"@es .
 <https://edint.es/def/certificado-energetico#UserRecommendations> <http://www.w3.org/2000/01/rdf-schema#label> "User recommendations"@en .
+# 
+# https://schema.org/PostalAddress
+<https://schema.org/PostalAddress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "Dirección postal según schema.org."@es .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "Postal address according to schema.org."@en .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Dirección postal (schema)"@es .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Postal address (schema)"@en .
 # 
 # 
 # 

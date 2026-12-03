@@ -955,13 +955,13 @@
     <rdfs:comment xml:lang="es">Certificado que reemplaza o renueva este certificado.</rdfs:comment>
     <rdfs:comment xml:lang="en">Certificate that renews or replaces this certificate.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://schema.org/PostalAddress">
+  <rdf:Description rdf:about="https://schema.org/PostalAddress">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="es">Dirección postal (schema)</rdfs:label>
     <rdfs:label xml:lang="en">Postal address (schema)</rdfs:label>
     <rdfs:comment xml:lang="es">Dirección postal según schema.org.</rdfs:comment>
     <rdfs:comment xml:lang="en">Postal address according to schema.org.</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource="http://schema.org/"/>
+    <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://edint.es/def/certificado-energetico#procedureVersion">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
