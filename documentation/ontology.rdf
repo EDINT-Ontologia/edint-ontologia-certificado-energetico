@@ -12,11 +12,11 @@
      xmlns:vocab="https://w3id.org/widoco/vocab#"
      xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/certificado-energetico">
-        <owl:versionIRI rdf:resource="https://edint.es/def/certificado-energetico/0.1.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/certificado-energetico/0.1.2"/>
         <terms:abstract xml:lang="en">Ontology focused on the energy performance certificate as a documentary unit, including energy rating, label, competent technician, improvement recommendations, calculation procedure and user recommendations.</terms:abstract>
         <terms:abstract xml:lang="es">Ontología centrada en el certificado de eficiencia energética como unidad documental, incluyendo calificación energética, etiqueta, técnico competente, recomendaciones de mejora, procedimiento de cálculo y recomendaciones de uso para el usuario.</terms:abstract>
-        <terms:bibliographicCitation xml:lang="en">EDINT Energy Performance Certificate Ontology for Buildings. EDINT. Revision: v0.1.1.</terms:bibliographicCitation>
-        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Certificados de Eficiencia Energética de Edificios. EDINT. Revisión: v0.1.1.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="en">EDINT Energy Performance Certificate Ontology for Buildings. EDINT. Revision: v0.1.2.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Certificados de Eficiencia Energética de Edificios. EDINT. Revisión: v0.1.2.</terms:bibliographicCitation>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-14</terms:created>
         <terms:creator rdf:nodeID="genid1"/>
         <terms:creator rdf:nodeID="genid2"/>
@@ -26,9 +26,9 @@
         <terms:creator rdf:nodeID="genid6"/>
         <terms:description xml:lang="en">An ontology modelling energy performance certificates for buildings according to Spanish Royal Decree 390/2021. The root class is EnergyCertificate; the building is an external entity that points to the certificate via a property defined in its own ontology.</terms:description>
         <terms:description xml:lang="es">Ontología que modela los certificados de eficiencia energética de edificios según el Real Decreto 390/2021. La clase raíz es EnergyCertificate; el edificio es una entidad externa que apunta al certificado mediante una propiedad definida en su propia ontología.</terms:description>
-        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:issued>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:issued>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:modified>
         <terms:publisher rdf:nodeID="genid7"/>
         <terms:source rdf:resource="https://www.boe.es/eli/es/rd/2021/06/01/390"/>
         <terms:title xml:lang="en">EDINT Energy Performance Certificate Ontology for Buildings</terms:title>
@@ -39,8 +39,8 @@
         <rdfs:comment xml:lang="es">Versión inicial (core) centrada en las clases principales: EnergyCertificate, EnergyRating, EnergyLabel, CompetentTechnician, ImprovementRecommendation, CalculationProcedure y UserRecommendations, con sus relaciones y propiedades.</rdfs:comment>
         <rdfs:label xml:lang="es">Certificados de Eficiencia Energética</rdfs:label>
         <rdfs:label xml:lang="en">Energy Performance Certificates</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-certificado-energetico/releases/tag/v0.1.0"/>
-        <owl:versionInfo>0.1.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-certificado-energetico/releases/tag/v0.1.1"/>
+        <owl:versionInfo>0.1.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-certificado-energetico"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
